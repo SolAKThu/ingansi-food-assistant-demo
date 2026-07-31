@@ -1,0 +1,9 @@
+# 高风险命令需人工确认，项目内代码可在工作区安全修改。
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+reasoning_effort = "high"
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+default_subagent_reasoning_effort = "high"

@@ -1,0 +1,11 @@
+# Local environment files and secrets. Commit only safe example templates.
+.env
+.env.*
+!.env.example
+*.log
+backend/bin/
+backend/tmp/
+frontend/node_modules/
+frontend/dist/
+coverage/
+/release/

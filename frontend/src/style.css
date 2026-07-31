@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #18222d;
+  background: #f5f7fa;
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { min-width: 320px; min-height: 100vh; margin: 0; }
+button, input, textarea { font: inherit; }
+
+.page-shell { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.admin-page { min-height: calc(100vh - 98px); padding: 22px; }
+.section-title { margin: 0; color: #18222d; font-size: 20px; font-weight: 700; }
+.muted { color: #718096; font-size: 13px; }
+.demo-notice { border: 1px solid #f6c36a; background: #fff8e9; color: #875500; }
