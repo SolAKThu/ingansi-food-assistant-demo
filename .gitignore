@@ -9,3 +9,8 @@ frontend/node_modules/
 frontend/dist/
 coverage/
 /release/
+
+# Local Codex sub-agent orchestration files; keep them on this machine only.
+AGENTS.md
+.codex/
+/agents配置.zip
